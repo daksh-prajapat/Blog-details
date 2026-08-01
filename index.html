@@ -1,0 +1,1395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Gallery</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="top-bar">
+            <p>INDIAN TENT MANUFACTURER BY</p>
+        </div>
+
+        <nav class="navbar">
+
+            <div class="nav-left" id="nav-menu">
+                <ul>
+                    <li class="has-mega-menu">
+
+                        <a href="#">
+                            Tents
+                            <i class="fa-solid fa-angle-down"></i>
+                        </a>
+
+                        <div class="mega-menu">
+
+                            <div class="mega-menu-container">
+
+                                <div class="mega-left">
+
+                                    <a href="#" class="menu-item active" data-tab="tab1">
+                                        <span>Resort & Glamping</span>
+                                    </a>
+
+                                    <a href="#" class="menu-item" data-tab="tab2">
+                                        <span>Outdoor Tents</span>
+                                    </a>
+
+                                    <a href="#" class="menu-item" data-tab="tab3">
+                                        <span>Event & Wedding</span>
+                                    </a>
+
+                                    <a href="#" class="menu-item" data-tab="tab4">
+                                        <span>Specialty & Custom Tents</span>
+                                    </a>
+
+                                </div>
+
+                                <div class="mega-right">
+
+                                    <div class="tab-content active" id="tab1">
+
+                                        <div class="mega-images">
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-1.png" alt="">
+                                                <p>Swiss Cottage</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-2.png" alt="">
+                                                <p>Resort</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-3.png" alt="">
+                                                <p>Bell Tent</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-4.png" alt="">
+                                                <p>Jaigarh</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-5.png" alt="">
+                                                <p>Gazebo</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-6.png" alt="">
+                                                <p>Safari Glamping</p>
+                                            </a>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="tab-content" id="tab2">
+
+                                        <div class="mega-images">
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-1.png" alt="">
+                                                <p>Outdoor 1</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-2.png" alt="">
+                                                <p>Outdoor 2</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-3.png" alt="">
+                                                <p>Outdoor 3</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-4.png" alt="">
+                                                <p>Outdoor 4</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-5.png" alt="">
+                                                <p>Outdoor 5</p>
+                                            </a>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="tab-content" id="tab3">
+
+                                        <div class="mega-images">
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-1.png" alt="">
+                                                <p>Wedding 1</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-2.png" alt="">
+                                                <p>Wedding 2</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-3.png" alt="">
+                                                <p>Wedding 3</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-4.png" alt="">
+                                                <p>Wedding 4</p>
+                                            </a>
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="tab-content" id="tab4">
+
+                                        <div class="mega-images">
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-1.png" alt="">
+                                                <p>Custom 1</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-2.png" alt="">
+                                                <p>Custom 2</p>
+                                            </a>
+
+                                            <a href="#" class="mega-card">
+                                                <img src="./images/m-3.png" alt="">
+                                                <p>Custom 3</p>
+                                            </a>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="mega-bottom">
+
+                                    <div class="bottom-left">
+
+                                        <div class="bottom-title">
+                                            Do you have any project we can help with?
+                                        </div>
+
+                                        <p>
+                                            With more than 3 decades of experience and in developing,
+                                            designing and supplying tents.
+                                        </p>
+
+                                        <a href="#">
+                                            Inquiry For Customization
+                                            <span>→</span>
+                                        </a>
+
+                                    </div>
+
+                                    <div class="bottom-right">
+
+                                        <img src="./images/logo.png" alt="">
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </li>
+                    <li>
+                        <a href="#">Locations <i class="fa-solid fa-angle-down"></i></a>
+                    </li>
+                    <li>
+                        <a href="#">Accessories <i class="fa-solid fa-angle-down"></i></a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="logo">
+                <a href="#">
+                    <img src="./images/logo.png" alt="Logo">
+                </a>
+            </div>
+
+            <div class="nav-right" id="nav-right-menu">
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li>
+                        <a href="#">Resources <i class="fa-solid fa-angle-down"></i></a>
+                    </li>
+                    <li>
+                        <a href="#">Contact us <i class="fa-solid fa-angle-down"></i></a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </nav>
+
+    </header>
+    <section class="blog-feature">
+        <div class="container">
+
+            <div class="blog-feature-wrapper">
+
+                <div class="blog-feature-image">
+                    <img src="images/main.png" alt="">
+                </div>
+
+                <div class="blog-feature-content">
+
+                    <span class="blog-date">
+                        Published on October 14, 2025 By admin
+                    </span>
+
+                    <h2>
+                        HOW TO STYLE BELL TENTS FOR COZY AND ELEGANT GATHERINGS?
+                    </h2>
+
+                    <p>
+                        Bell tents have grown in popularity over the years as an ideal choice for cosy yet elegant
+                        outdoor gatherings. Whether you are hosting a backyard party, planning a camping trip, or
+                        organising a special event, bell tents provide a beautiful and functional setting. If you are
+                        looking to create a warm and inviting atmosphere, learning how to style your bell tent is
+                        essential. This comprehensive guide will explore key tips and fresh ideas for styling your
+                        canvas bell tent so it becomes the perfect backdrop. Whether you’re interested in Indian tents,
+                        looking to purchase from a canvas bell tent manufacturer, or exploring options like bell canvas
+                        in Australia, this article has you covered.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="guide-section">
+
+        <div class="container">
+
+            <div class="guide-wrapper">
+
+                <!-- ======================
+                LEFT STICKY SIDEBAR
+            ======================= -->
+
+                <aside class="guide-sidebar">
+
+                    <div class="guide-sidebar-inner">
+
+                        <h3 class="sidebar-title">
+                            HEADING
+                        </h3>
+
+                        <ul class="sidebar-menu">
+
+                            <li class="active">
+                                <a href="#intro">Why Choose a Canvas Bell Tent?</a>
+                            </li>
+
+                            <li>
+                                <a href="#section1">1. Space Planning & Layout</a>
+                            </li>
+
+                            <li>
+                                <a href="#section2">2. Comfortable Seating Solutions</a>
+                            </li>
+
+                            <li>
+                                <a href="#section3">3. Lighting For Ambience</a>
+                            </li>
+
+                            <li>
+                                <a href="#section4">4. Textiles & Colours</a>
+                            </li>
+
+                            <li>
+                                <a href="#section5">5. Natural Elements</a>
+                            </li>
+
+                            <li>
+                                <a href="#section6">6. Decorative Accessories</a>
+                            </li>
+
+                            <li>
+                                <a href="#section7">7. Dining Arrangement</a>
+                            </li>
+
+                            <li>
+                                <a href="#section8">8. Sleeping Area</a>
+                            </li>
+
+                            <li>
+                                <a href="#section9">9. Entertainment Corner</a>
+                            </li>
+
+                            <li>
+                                <a href="#section10">10. Final Touches</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </aside>
+
+                <!-- ======================
+                  RIGHT CONTENT
+            ======================= -->
+
+                <div class="guide-content">
+
+                    <!-- Intro -->
+
+                    <section class="guide-intro section" id="intro">
+
+                        <h2>
+                            Why Choose a Canvas Bell Tent?
+                        </h2>
+
+                        <p>
+                            Canvas bell tents stand out due to their durability, breathability, and classic style.
+                            Unlike synthetic tents, canvas offers better insulation and natural ventilation, making the
+                            interior more comfortable during different weather conditions. Canvas bell tents are
+                            spacious inside, perfect for lounging, dining, or sleeping comfortably. If you purchase from
+                            a reputable canvas bell tent manufacturer, you are assured of quality materials and
+                            craftsmanship that allow your tent to last through many seasons.
+                        </p>
+
+                    </section>
+
+
+                    <!-- 1 -->
+
+                    <section class="guide-item section" id="section1">
+
+                        <div class="guide-image">
+
+                            <img src="images/b-1.png" alt="">
+
+                        </div>
+
+                        <div class="guide-text">
+
+                            <h3>
+                                1. Space Planning and Layout
+                            </h3>
+
+                            <p>
+                                Before you jump into decor, consider the layout. Utilise the round shape of your canvas
+                                bell tent to create different zones such as seating, dining, and sleeping areas. Use
+                                large rugs to define each zone and add texture and warmth underfoot. In Indian tents,
+                                rich carpets with traditional patterns make an eye-catching foundation that complements
+                                the natural canvas colour. Macrame hangings or fabric panels can be used to accentuate
+                                these zones softly.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- 2 -->
+
+                    <section class="guide-item section" id="section2">
+
+                        <div class="guide-image">
+
+                            <img src="images/b-2.png" alt="">
+
+                        </div>
+
+                        <div class="guide-text">
+
+                            <h3>
+                                2. Comfortable Seating Solutions
+                            </h3>
+
+                            <p>
+                                Comfort is vital to a cosy gathering. Include comfortable cushions and pouffes, inviting
+                                people to sit and relax. Use a mix of sizes and fabrics to create a layered look that
+                                feels personal and inviting. Floor seating is common in cultures using Indian tents, but
+                                combining it with low wooden tables or ottomans makes it both functional and stylish.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- 3 -->
+
+                    <section class="guide-item section" id="section3">
+
+                        <div class="guide-image">
+
+                            <img src="images/b-3.png" alt="">
+
+                        </div>
+
+                        <div class="guide-text">
+
+                            <h3>
+                                3. LIGHTING FOR AMBIENCE
+                            </h3>
+
+                            <p>
+                                Lighting transforms the tent space from day to night. String fairy lights across the
+                                ceiling for a starry effect. Incorporate lanterns with candles or use battery-operated
+                                LED lights to create warmth without worrying about open flames. Local Indian tents often
+                                use oil lamps or intricately carved lanterns to add cultural charm. Soft, warm lighting
+                                inside the tent adds to relaxation and elegance.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- Text Only -->
+
+                    <section class="guide-full-text section" id="section4">
+
+                        <h3>
+                            4. TEXTILES & COLOURS
+                        </h3>
+
+                        <p>
+                            Use textiles in soft, earthy tones, such as beige, terracotta, and muted greens, which
+                            perfectly complement the natural canvas colour. Layer these with throws, blankets, and
+                            drapes for added comfort and privacy. Throw pillows with geometric or ethnic prints,
+                            inspired by Indian tents, enhance the style quotient while staying cosy.
+                        </p>
+
+                    </section>
+
+
+                    <!-- 5 -->
+
+                    <section class="guide-item section" id="section5">
+
+                        <div class="guide-image">
+
+                            <img src="images/b-1.png" alt="">
+
+                        </div>
+
+                        <div class="guide-text">
+
+                            <h3>
+                                1. Space Planning and Layout
+                            </h3>
+
+                            <p>
+                                Before you jump into decor, consider the layout. Utilise the round shape of your canvas
+                                bell tent to create different zones such as seating, dining, and sleeping areas. Use
+                                large rugs to define each zone and add texture and warmth underfoot. In Indian tents,
+                                rich carpets with traditional patterns make an eye-catching foundation that complements
+                                the natural canvas colour. Macrame hangings or fabric panels can be used to accentuate
+                                these zones softly.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- 6 -->
+
+                    <section class="guide-item section" id="section6">
+
+                        <div class="guide-image">
+
+                            <img src="images/b-2.png" alt="">
+
+                        </div>
+
+                        <div class="guide-text">
+
+                            <h3>
+                                2. Comfortable Seating Solutions
+                            </h3>
+
+                            <p>
+                                Comfort is vital to a cosy gathering. Include comfortable cushions and pouffes, inviting
+                                people to sit and relax. Use a mix of sizes and fabrics to create a layered look that
+                                feels personal and inviting. Floor seating is common in cultures using Indian tents, but
+                                combining it with low wooden tables or ottomans makes it both functional and stylish.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- 7 -->
+
+                    <section class="guide-item section" id="section7">
+
+                        <div class="guide-image">
+
+                            <img src="images/b-4.png" alt="">
+
+                        </div>
+
+                        <div class="guide-text">
+
+                            <h3>
+                                3. Lighting for Ambience
+                            </h3>
+
+                            <p>
+                                Lighting transforms the tent space from day to night. String fairy lights across the
+                                ceiling for a starry effect. Incorporate lanterns with candles or use battery-operated
+                                LED lights to create warmth without worrying about open flames. Local Indian tents often
+                                use oil lamps or intricately carved lanterns to add cultural charm. Soft, warm lighting
+                                inside the tent adds to relaxation and elegance.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- 8 -->
+
+                    <section class="guide-item section" id="section8">
+
+                        <div class="guide-image">
+
+                            <img src="images/b-2.png" alt="">
+
+                        </div>
+
+                        <div class="guide-text">
+
+                            <h3>
+                                4. Textiles and Colours
+                            </h3>
+
+                            <p>
+                                Use textiles in soft, earthy tones, such as beige, terracotta, and muted greens, which
+                                perfectly complement the natural canvas colour. Layer these with throws, blankets, and
+                                drapes for added comfort and privacy. Throw pillows with geometric or ethnic prints,
+                                inspired by Indian tents, enhance the style quotient while staying cosy.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- 9 -->
+
+                    <section class="guide-item section" id="section9">
+
+                        <div class="guide-image">
+
+                            <img src="images/b-3.png" alt="">
+
+                        </div>
+
+                        <div class="guide-text">
+
+                            <h3>
+                                3. Lighting for Ambience
+                            </h3>
+
+                            <p>
+                                Lighting transforms the tent space from day to night. String fairy lights across the
+                                ceiling for a starry effect. Incorporate lanterns with candles or use battery-operated
+                                LED lights to create warmth without worrying about open flames. Local Indian tents often
+                                use oil lamps or intricately carved lanterns to add cultural charm. Soft, warm lighting
+                                inside the tent adds to relaxation and elegance.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- 10 -->
+
+                    <section class="guide-item section" id="section10">
+
+                        <div class="guide-image">
+
+                            <img src="images/b-2.png" alt="">
+
+                        </div>
+
+                        <div class="guide-text">
+
+                            <h3>
+                                4. Textiles and Colours
+                            </h3>
+
+                            <p>
+                                Use textiles in soft, earthy tones, such as beige, terracotta, and muted greens, which
+                                perfectly complement the natural canvas colour. Layer these with throws, blankets, and
+                                drapes for added comfort and privacy. Throw pillows with geometric or ethnic prints,
+                                inspired by Indian tents, enhance the style quotient while staying cosy.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+
+
+
+                </div>
+
+            </div>
+            <!-- Author Card -->
+
+            <section class="author-card">
+
+                <div class="author-image">
+
+                    <img src="./images/swati.png" alt="Swati Taluka">
+
+                </div>
+
+                <div class="author-content">
+
+                    <h3>SWATI TALUKA</h3>
+
+                    <span>Leading Innovation at Indian Tent Manufacturer</span>
+
+                    <p>
+                        Since 2017, Swati Taluka has spearheaded Indian Tent Manufacturer,
+                        overseeing production, exports, and marketing efforts. With a focus
+                        on quality and innovation, she ensures the success of our renowned
+                        tent collection, which includes Safari tents, canvas bell tents,
+                        outdoor parasols, marquee tents and wedding tents. She ensures that
+                        each product meets the highest standards of quality and
+                        craftsmanship.
+                    </p>
+
+                    <div class="author-social">
+
+                        <span>Follow us:</span>
+
+                        <a href="#">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="blog-collection-section">
+
+        <div class="blog-collection-container">
+
+            <!-- Heading -->
+
+            <div class="blog-heading">
+
+                <span>OTHER BLOGS</span>
+
+                <p class="blog-title">
+                    EXPERT INSIGHTS FROM THE WORLD OF TENTS & EVENTS
+                </p>
+
+                <p class="blog-subtitle">
+                    With more than 3 decades of experience and in depth knowledge in developing, designing and supplying
+                    tents. We are leading tent manufacturers in Jaipur, Rajasthan. With a focus on the India,
+                </p>
+
+            </div>
+
+            <!-- Slider -->
+
+            <div class="swiper blogSwiper">
+
+                <div class="swiper-wrapper">
+
+                    <!-- BLOG CARD 1 -->
+
+                    <div class="swiper-slide">
+
+                        <div class="blog-card">
+
+                            <!-- Front -->
+
+                            <div class="blog-front">
+
+                                <img src="./images/s-1.png" alt="">
+
+                                <p>How to Style Bell Tents for Cozy and Elegant Gatherings?</p>
+
+                            </div>
+
+                            <!-- Back -->
+
+                            <div class="blog-back">
+
+                                <div class="blog-back-content">
+
+                                    <p class="blog-back-text">
+
+                                        With more than 3 decades of experience and in depth knowledge in developing,
+                                        designing and supplying tents. We are leading tent manufacturers in Jaipur,
+                                        Rajasthan. With a focus on the India, UK, USA, Australia, and Canada, we are
+                                        among the top tent producers, exporters, and suppliers globally.
+
+                                    </p>
+
+                                    <a href="#">
+                                        Read Full Blog
+                                    </a>
+
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- BLOG CARD 2 -->
+
+                    <div class="swiper-slide">
+
+                        <div class="blog-card">
+
+                            <div class="blog-front">
+
+                                <img src="./images/s-2.png" alt="">
+
+                                <p>How to Style Bell Tents for Cozy and Elegant Gatherings?</p>
+
+                            </div>
+
+                            <div class="blog-back">
+
+                                <div class="blog-back-content">
+
+                                    <p class="blog-back-text">
+
+                                        With more than 3 decades of experience and in depth knowledge in developing,
+                                        designing and supplying tents. We are leading tent manufacturers in Jaipur,
+                                        Rajasthan. With a focus on the India, UK, USA, Australia, and Canada, we are
+                                        among the top tent producers, exporters, and suppliers globally.
+
+                                    </p>
+
+                                    <a href="#">
+                                        Read Full Blog
+                                    </a>
+
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- BLOG CARD 3 -->
+
+                    <div class="swiper-slide">
+
+                        <div class="blog-card">
+
+                            <div class="blog-front">
+
+                                <img src="./images/s-3.png" alt="">
+
+                                <p>How to Style Bell Tents for Cozy and Elegant Gatherings?</p>
+
+                            </div>
+
+                            <div class="blog-back">
+
+                                <div class="blog-back-content">
+
+                                    <p class="blog-back-text">
+
+                                        With more than 3 decades of experience and in depth knowledge in developing,
+                                        designing and supplying tents. We are leading tent manufacturers in Jaipur,
+                                        Rajasthan. With a focus on the India, UK, USA, Australia, and Canada, we are
+                                        among the top tent producers, exporters, and suppliers globally.
+
+                                    </p>
+
+                                    <a href="#">
+                                        Read Full Blog
+                                    </a>
+
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- BLOG CARD 4 -->
+
+                    <div class="swiper-slide">
+
+                        <div class="blog-card">
+
+                            <div class="blog-front">
+
+                                <img src="./images/s-1.png" alt="">
+
+                                <p>How to Style Bell Tents for Cozy and Elegant Gatherings?</p>
+
+                            </div>
+
+                            <div class="blog-back">
+
+                                <div class="blog-back-content">
+
+                                    <p class="blog-back-text">
+                                        With more than 3 decades of experience and in depth knowledge in developing,
+                                        designing and supplying tents. We are leading tent manufacturers in Jaipur,
+                                        Rajasthan. With a focus on the India, UK, USA, Australia, and Canada, we are
+                                        among the top tent producers, exporters, and suppliers globally.
+
+                                    </p>
+
+                                    <a href="#">
+                                        Read Full Blog
+                                    </a>
+
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- BLOG CARD 5 -->
+
+                    <div class="swiper-slide">
+
+                        <div class="blog-card">
+
+                            <div class="blog-front">
+
+                                <img src="./images/s-2.png" alt="">
+
+                                <p>How to Style Bell Tents for Cozy and Elegant Gatherings?</p>
+
+                            </div>
+
+                            <div class="blog-back">
+
+                                <div class="blog-back-content">
+
+                                    <p class="blog-back-text">
+
+                                        With more than 3 decades of experience and in depth knowledge in developing,
+                                        designing and supplying tents. We are leading tent manufacturers in Jaipur,
+                                        Rajasthan. With a focus on the India, UK, USA, Australia, and Canada, we are
+                                        among the top tent producers, exporters, and suppliers globally.
+
+                                    </p>
+
+                                    <a href="#">
+                                        Read Full Blog
+                                    </a>
+
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- BLOG CARD 6 -->
+
+                    <div class="swiper-slide">
+
+                        <div class="blog-card">
+
+                            <div class="blog-front">
+
+                                <img src="./images/s-3.png" alt="">
+
+                                <p>How to Style Bell Tents for Cozy and Elegant Gatherings?</p>
+
+                            </div>
+
+                            <div class="blog-back">
+
+                                <div class="blog-back-content">
+
+                                    <p class="blog-back-text">
+
+                                        With more than 3 decades of experience and in depth knowledge in developing,
+                                        designing and supplying tents. We are leading tent manufacturers in Jaipur,
+                                        Rajasthan. With a focus on the India, UK, USA, Australia, and Canada, we are
+                                        among the top tent producers, exporters, and suppliers globally.
+
+                                    </p>
+
+                                    <a href="#">
+                                        Read Full Blog
+                                    </a>
+
+                                </div>
+
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Arrows -->
+
+                <div class="swiper-button-prev"></div>
+
+                <div class="swiper-button-next"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="experts-section">
+
+        <div class="experts-container">
+
+            <div class="experts-bg">
+
+                <img src="./images/expert.png" alt="Experts">
+
+            </div>
+
+            <div class="experts-overlay">
+
+                <div class="experts-content">
+
+                    <p class="experts-title">
+                        EXPERTS
+                    </p>
+
+                    <span class="experts-subtitle">
+                        TRANSFORM FOR YOU AS YOU WANT
+                    </span>
+
+                    <a href="#" class="experts-btn">
+                        LET'S DISCUSS YOUR IDEA
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-overlay"></div>
+
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                <div class="footer-left">
+
+                    <a href="#" class="footer-logo">
+                        <img src="./images/f-logo.png" alt="Taluka Logo">
+                    </a>
+
+                    <p>
+                        With more than 3 decades of experience and in depth
+                        knowledge in developing, designing and supplying tents.
+                        We are leading tent manufacturers in Jaipur, Rajasthan.
+                    </p>
+
+                    <div class="footer-divider"></div>
+
+                    <div class="footer-badges">
+
+                        <div class="badge">
+                            <img src="./images/f-i-1.png" alt="">
+                        </div>
+
+                        <div class="badge">
+                            <img src="./images/f-i-2.png" alt="">
+                        </div>
+
+                        <div class="badge">
+                            <img src="./images/f-i-3.png" alt="">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <div class="footer-heading">Quick Links</div>
+
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <div class="footer-heading">Products</div>
+
+                    <ul>
+                        <li><a href="#">Tents</a></li>
+                        <li><a href="#">Garden Parasols</a></li>
+                        <li><a href="#">Swiss Cottage Tents</a></li>
+                        <li><a href="#">Event Tent</a></li>
+                        <li><a href="#">Mughal Tent</a></li>
+                        <li><a href="#">Canvas Marquee Tent</a></li>
+                        <li><a href="#">Safari Glamping Tent</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <div class="footer-heading">Accessories</div>
+
+                    <ul>
+                        <li><a href="#">Tassels</a></li>
+                        <li><a href="#">Valances</a></li>
+                        <li><a href="#">Fabric Prints</a></li>
+                        <li><a href="#">Fabric Colors</a></li>
+                        <li><a href="#">Borders</a></li>
+                        <li><a href="#">Finials</a></li>
+                        <li><a href="#">Parasol Base</a></li>
+                        <li><a href="#">Parasol Frame</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-contact">
+
+                    <div class="footer-heading">Get In Touch</div>
+
+                    <div class="contact-item">
+
+                        <p>
+                            Store 127, The Rambagh Palace Hotel,
+                            Bhawani Singh Road, Jaipur
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>Connect us</span>
+                        <br>
+                        <a href="tel:+919799996670">
+                            +91 9799996670
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fa-regular fa-envelope"></i> <span>Mail ON</span>
+                        <br>
+                        <a href="mailto:info@indiantentmanufacturer.com">
+                            info@indiantentmanufacturer.com
+                        </a>
+                    </div>
+
+                    <div class="footer-subheading">Follow</div>
+
+                    <div class="footer-social">
+
+                        <a href="#">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-pinterest-p"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © Copyright 2026. All Rights Reserved by Taluka.
+            </p>
+        </div>
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLeft = document.getElementById('nav-menu');
+        const navRight = document.getElementById('nav-right-menu');
+
+        hamburger.addEventListener('click', function () {
+            navLeft.classList.toggle('active');
+            navRight.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+
+        const menuItems = document.querySelectorAll(".menu-item");
+        const tabContents = document.querySelectorAll(".tab-content");
+
+        menuItems.forEach(item => {
+
+            item.addEventListener("click", function (e) {
+
+                e.preventDefault();
+
+                menuItems.forEach(link => {
+                    link.classList.remove("active");
+                });
+
+                tabContents.forEach(tab => {
+                    tab.classList.remove("active");
+                });
+
+                this.classList.add("active");
+
+                const tabID = this.dataset.tab;
+
+                document
+                    .getElementById(tabID)
+                    .classList.add("active");
+
+            });
+
+        });
+
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const sections = document.querySelectorAll(".section");
+            const menuLinks = document.querySelectorAll(".sidebar-menu li a");
+
+            // ===============================
+            // Smooth Scroll
+            // ===============================
+
+            menuLinks.forEach(link => {
+
+                link.addEventListener("click", function (e) {
+
+                    e.preventDefault();
+
+                    const target = document.querySelector(this.getAttribute("href"));
+
+                    if (target) {
+
+                        window.scrollTo({
+
+                            top: target.offsetTop - 30,
+
+                            behavior: "smooth"
+
+                        });
+
+                    }
+
+                });
+
+            });
+
+
+            // ===============================
+            // Active Menu While Scrolling
+            // ===============================
+
+            const observer = new IntersectionObserver((entries) => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        const id = entry.target.getAttribute("id");
+
+                        menuLinks.forEach(link => {
+
+                            link.parentElement.classList.remove("active");
+
+                            if (link.getAttribute("href") === "#" + id) {
+
+                                link.parentElement.classList.add("active");
+
+                                // Active item sidebar ke andar visible rahe
+                                link.scrollIntoView({
+
+                                    behavior: "smooth",
+
+                                    block: "nearest"
+
+                                });
+
+                            }
+
+                        });
+
+                    }
+
+                });
+
+            }, {
+
+                threshold: 0.45
+
+            });
+
+            sections.forEach(section => observer.observe(section));
+
+        });
+
+
+
+        const blogSwiper = new Swiper(".blogSwiper", {
+
+            loop: true,
+
+            speed: 900,
+
+            grabCursor: true,
+
+            watchSlidesProgress: true,
+
+            slidesPerGroup: 1,
+
+            autoplay: {
+                delay: 2000,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true
+            },
+
+            navigation: {
+                nextEl: ".blogSwiper .swiper-button-next",
+                prevEl: ".blogSwiper .swiper-button-prev"
+            },
+
+            breakpoints: {
+
+                0: {
+                    slidesPerView: 2,
+                    spaceBetween: 20
+                },
+
+                768: {
+                    slidesPerView: 3,
+                    spaceBetween: 20
+                },
+
+                1025: {
+                    slidesPerView: 3,
+                    spaceBetween: 30
+                }
+
+            }
+
+        });
+    </script>
+
+</body>
+
+</html>
