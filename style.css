@@ -337,6 +337,7 @@ header {
     line-height: 29px;
     color: #18171C;
     margin-bottom: 18px;
+    max-width: 485px;
 }
 
 @media (max-width:1200px) {
@@ -399,8 +400,8 @@ header {
     }
 
     .blog-feature-content h2 {
-        margin:  0 auto 10px;
-         font-size: 34px;
+        margin: 0 auto 10px;
+        font-size: 34px;
     }
 
 }
@@ -477,6 +478,7 @@ header {
 }
 
 .guide-wrapper {
+    padding: 0 20px;
     display: grid;
     grid-template-columns: 351px 1fr;
     gap: 60px;
@@ -1592,7 +1594,7 @@ html {
 
     .blogSwiper .swiper-button-next,
     .blogSwiper .swiper-button-prev {
-        display: none;
+        display: block;
     }
 }
 
