@@ -259,11 +259,11 @@
 
             <div class="blog-feature-wrapper">
 
-                <div class="blog-feature-image">
+                <div class="blog-feature-image fade-up">
                     <img src="images/main.png" alt="">
                 </div>
 
-                <div class="blog-feature-content">
+                <div class="blog-feature-content fade-up">
 
                     <span class="blog-date">
                         Published on October 14, 2025 By admin
@@ -301,7 +301,7 @@
                 LEFT STICKY SIDEBAR
             ======================= -->
 
-                <aside class="guide-sidebar">
+                <aside class="guide-sidebar fade-up">
 
                     <div class="guide-sidebar-inner">
 
@@ -369,7 +369,7 @@
 
                     <!-- Intro -->
 
-                    <section class="guide-intro section" id="intro">
+                    <section class="guide-intro section fade-up" id="intro">
 
                         <h2>
                             Why Choose a Canvas Bell Tent?
@@ -389,7 +389,7 @@
 
                     <!-- 1 -->
 
-                    <section class="guide-item section" id="section1">
+                    <section class="guide-item section fade-up" id="section1">
 
                         <div class="guide-image">
 
@@ -419,7 +419,7 @@
 
                     <!-- 2 -->
 
-                    <section class="guide-item section" id="section2">
+                    <section class="guide-item section fade-up" id="section2">
 
                         <div class="guide-image">
 
@@ -447,7 +447,7 @@
 
                     <!-- 3 -->
 
-                    <section class="guide-item section" id="section3">
+                    <section class="guide-item section fade-up" id="section3">
 
                         <div class="guide-image">
 
@@ -476,7 +476,7 @@
 
                     <!-- Text Only -->
 
-                    <section class="guide-full-text section" id="section4">
+                    <section class="guide-full-text section fade-up" id="section4">
 
                         <h3>
                             4. TEXTILES & COLOURS
@@ -494,7 +494,7 @@
 
                     <!-- 5 -->
 
-                    <section class="guide-item section" id="section5">
+                    <section class="guide-item section fade-up" id="section5">
 
                         <div class="guide-image">
 
@@ -524,7 +524,7 @@
 
                     <!-- 6 -->
 
-                    <section class="guide-item section" id="section6">
+                    <section class="guide-item section fade-up" id="section6">
 
                         <div class="guide-image">
 
@@ -552,7 +552,7 @@
 
                     <!-- 7 -->
 
-                    <section class="guide-item section" id="section7">
+                    <section class="guide-item section fade-up" id="section7">
 
                         <div class="guide-image">
 
@@ -581,7 +581,7 @@
 
                     <!-- 8 -->
 
-                    <section class="guide-item section" id="section8">
+                    <section class="guide-item section fade-up" id="section8">
 
                         <div class="guide-image">
 
@@ -609,7 +609,7 @@
 
                     <!-- 9 -->
 
-                    <section class="guide-item section" id="section9">
+                    <section class="guide-item section fade-up" id="section9">
 
                         <div class="guide-image">
 
@@ -638,7 +638,7 @@
 
                     <!-- 10 -->
 
-                    <section class="guide-item section" id="section10">
+                    <section class="guide-item section fade-up" id="section10">
 
                         <div class="guide-image">
 
@@ -672,7 +672,7 @@
             </div>
             <!-- Author Card -->
 
-            <section class="author-card">
+            <section class="author-card fade-up">
 
                 <div class="author-image">
 
@@ -742,7 +742,7 @@
 
             <!-- Heading -->
 
-            <div class="blog-heading">
+            <div class="blog-heading fade-up">
 
                 <span>OTHER BLOGS</span>
 
@@ -759,7 +759,7 @@
 
             <!-- Slider -->
 
-            <div class="swiper blogSwiper">
+            <div class="swiper blogSwiper fade-up">
 
                 <div class="swiper-wrapper">
 
@@ -794,7 +794,7 @@
 
                                     </p>
 
-                                    <a href="#">
+                                    <a href="#" class="btn-animate">
                                         Read Full Blog
                                     </a>
 
@@ -835,7 +835,7 @@
 
                                     </p>
 
-                                    <a href="#">
+                                    <a href="#" class="btn-animate">
                                         Read Full Blog
                                     </a>
 
@@ -876,7 +876,7 @@
 
                                     </p>
 
-                                    <a href="#">
+                                    <a href="#" class="btn-animate">
                                         Read Full Blog
                                     </a>
 
@@ -916,7 +916,7 @@
 
                                     </p>
 
-                                    <a href="#">
+                                    <a href="#" class="btn-animate">
                                         Read Full Blog
                                     </a>
 
@@ -957,7 +957,7 @@
 
                                     </p>
 
-                                    <a href="#">
+                                    <a href="#" class="btn-animate">
                                         Read Full Blog
                                     </a>
 
@@ -998,7 +998,7 @@
 
                                     </p>
 
-                                    <a href="#">
+                                    <a href="#" class="btn-animate">
                                         Read Full Blog
                                     </a>
 
@@ -1067,7 +1067,7 @@
 
         <div class="footer-container">
 
-            <div class="footer-grid">
+            <div class="footer-grid fade-up">
 
                 <div class="footer-left">
 
@@ -1223,6 +1223,24 @@
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script>
+        // ===============================
+        // Scroll Fade In Up Animation
+        // ===============================
+        document.addEventListener("DOMContentLoaded", function () {
+            const fadeEls = document.querySelectorAll('.fade-up');
+            const fadeObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        fadeObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.15 });
+            fadeEls.forEach(function (el) {
+                fadeObserver.observe(el);
+            });
+        });
+
         const hamburger = document.getElementById('hamburger');
         const navLeft = document.getElementById('nav-menu');
         const navRight = document.getElementById('nav-right-menu');
